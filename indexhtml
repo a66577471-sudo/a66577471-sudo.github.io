@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Удаленные предметы Minecraft</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #1a1a1a;
+            color: #f0f0f0;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background-color: #2d2d2d;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #5a5a5a;
+        }
+        
+        h1 {
+            color: #4CAF50;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #aaa;
+            font-size: 1.2rem;
+        }
+        
+        .intro {
+            background-color: #3a3a3a;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #4CAF50;
+        }
+        
+        .item {
+            background-color: #3a3a3a;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+            border: 1px solid #5a5a5a;
+        }
+        
+        .item-title {
+            color: #4CAF50;
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+        
+        .item-meta {
+            color: #aaa;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+        
+        .image-placeholder {
+            background-color: #2d2d2d;
+            border: 2px dashed #5a5a5a;
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+            margin: 20px 0;
+            color: #888;
+            font-style: italic;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #5a5a5a;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        .minecraft-btn {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+        
+        .minecraft-btn:hover {
+            background-color: #3d8b40;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Удаленные предметы Minecraft</h1>
+            <p class="subtitle">Предметы, которые когда-то были в игре, но были удалены разработчиками</p>
+        </header>
+        
+        <section class="intro">
+            <h2>О проекте</h2>
+            <p>В Minecraft за годы существования было множество предметов, которые появлялись в тестовых версиях или были добавлены, но потом удалены. Этот сайт рассказывает о самых интересных из них.</p>
+            <p>Замените текстовые описания на свои и добавьте картинки в указанные места.</p>
+        </section>
+        
+        <section class="items-list">
+            <div class="item">
+                <h3 class="item-title">Розовый wither</h3>
+                <p class="item-meta">Появился в: Beta 1.9 | Удален в: Release 1.0</p>
+                <p>Розовый wither был одним из первых концептов босса Визера. Вместо трех голов у него была одна, а его скелет был розового цвета.</p>
+                
+                <div class="image-placeholder">
+                    <wither class="png"></wither>
+                </div>
+                
+                <p>Был удален, так как разработчикам не понравилась его модель, и они создали того wither, которого мы знаем сегодня (к сожелению я не нашел его оригинальную картинку и взял картинку из апрельского обнволения).</p>
+            </div>
+            
+            <div class="item">
+                <h3 class="item-title">Гигант</h3>
+                <p class="item-meta">Появился в: Infdev | Удален в: Beta 1.8</p>
+                <p>Гигант — это огромный зомби, который был в 6 раз выше обычного зомби. Его можно было вызвать только с помощью команд или модов.</p>
+                
+                <div class="image-placeholder">
+                    <Zombi class="png"></Zombi>
+                
+                    
+                </div>
+                
+                <p>Был удален из-за проблем с ИИ и анимацией, но до сих пор остается в коде игры как неиспользуемый моб.</p>
+            </div>
+            
+            <div class="item">
+                <h3 class="item-title">Кирпичные пирамиды</h3>
+                <p class="item-meta">Были добавлены в первые версии minecraft indef</p>
+                <p>Это редкие структуры, существовавшие в ранних версиях Infdev. Пирамиды не имели внутренних комнат. У них есть одно интересное свойство: уже на глубине 1 блой камок под пирамидой лежит слня и земли. Из этого следует, что пирамида появляется сразу над местностью вместо того, чтобы дополняться подземной частью. Пирамиды были удалены в последующих версиях Infdev. Обычно пирамида имела основание 64 × 64 блока и была 64 блока в высоту. Когда пирамида находилась на поверхности большого объёма воды, вода считалась за основание. Пирамиды были описаны как ошибка генерации, предусматривающая кирпичи. Notch ввёл кирпичную пирамиду с целью тестирования бесконечного мира и бесконечной генерации структур.</p>
+                
+                <div class="image-placeholder">
+                    <piramid class="png"></piramid>
+                
+                </div>
+                
+                <p>Нотч отказался от этой идеи, и удалили эти пирамиды.</p>
+            </div>
+            
+            <div class="item">
+                <h3 class="item-title">Херобрин</h3>
+                <p class="item-meta">Появился в Minecraft indef, удален был неизвестно.</p>
+                <p>Хиробрин, или Херобрин, — городская легенда и крипипаста из компьютерной игры Minecraft. Хиробрин представляет собой версию персонажа Стива, но с полностью белыми глазами без зрачков и поведением, которое в основном заключается в разрушении мира игрока. Легенда возникла из анонимного поста на имиджборде 4chan в 2010 году, где автор сообщил о встрече со странной фигурой в однопользовательском мире. Когда он попытался поговорить о ней с другими игроками, его сообщения были удалены. Легенда была популяризирована видеоблогерами и стримерами.</p>
+                
+                <div class="image-placeholder">
+                <Herobrin class="png"></Herobrin>
+                    
+                </div>
+                
+                <p>Удален был неизвестно но компания моджанг досихпор шутит и в каждом обновлении говорит что Херобрин был удален</p>
+            </div>
+        </section>
+        
+        <footer>
+            <a href="#" class="minecraft-btn">Наверх</a>
+        </footer>
+    </div>
+    
+    <script>
+        document.querySelector('.minecraft-btn').addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    </script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
